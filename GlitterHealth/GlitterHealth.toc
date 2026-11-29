@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Glitter Health
+## Notes: Activity rings and a daily health dashboard for your character.
+## Author: Melissa Mikulas
+## Version: 2.0
+## SavedVariablesPerCharacter: GlitterHealthForeverDB
+## Category-enUS: Roleplay
+## IconTexture: Interface\Icons\INV_ValentinesCandy
+
+Core.lua
+Tracker.lua
+Dashboard.lua
